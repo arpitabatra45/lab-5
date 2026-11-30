@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learnify | Learn Beautifully</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #faf7ff;
+    color: #302744;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: white;
+}
+
+.logo {
+    color: #9164d8;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+nav input {
+    padding: 12px 20px;
+    width: 280px;
+    border: 1px solid #eee5fa;
+    border-radius: 30px;
+    background: #faf7ff;
+    outline: none;
+}
+
+button {
+    background: linear-gradient(120deg,#a77be8,#7954d8);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #cdb6f0;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(120deg,#eee5ff,#ffeafa,#e6f1ff);
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: #9365dc;
+}
+
+.hero p {
+    color: #766b83;
+    margin-bottom: 28px;
+}
+
+.hero input {
+    padding: 15px 20px;
+    width: 260px;
+    border: none;
+    border-radius: 30px;
+    margin-right: 10px;
+}
+
+/* Categories */
+.categories {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.category-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(120px,1fr));
+    gap: 20px;
+}
+
+.category {
+    background: white;
+    padding: 25px 10px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #e9dff3;
+    transition: 0.3s;
+}
+
+.category:hover {
+    transform: translateY(-8px);
+    background: #f1e8ff;
+}
+
+.category span {
+    font-size: 32px;
+}
+
+.category p {
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+/* Courses */
+.courses {
+    padding: 40px 7% 70px;
+}
+
+.course-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+}
+
+.course {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #e9dff3;
+    transition: 0.3s;
+}
+
+.course:hover {
+    transform: translateY(-7px);
+}
+
+.course img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.course-content {
+    padding: 18px;
+}
+
+.course-content h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.rating {
+    color: #e8a83e;
+    font-size: 14px;
+}
+
+.tag {
+    display: inline-block;
+    background: #f0e7ff;
+    color: #8758cf;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background: #302744;
+    color: white;
+    text-align: center;
+    padding: 28px;
+}
+
+@media(max-width:650px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav input {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero input {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Learnify ✨</div>
+    <input type="text" placeholder="🔍 Search your favourite course...">
+    <div>
+        <button>Login</button>
+        <button>Sign Up</button>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Learn Today, <span>Shine Tomorrow!</span> 🌸</h1>
+    <p>Discover your passion. Learn new skills. Build your dream future.</p>
+
+    <input type="text" placeholder="What do you want to learn?">
+    <button>Explore Courses →</button>
+</section>
+
+<section class="categories">
+    <h2>Explore Categories 🌷</h2>
+
+    <div class="category-list">
+        <div class="category"><span>💻</span><p>Development</p></div>
+        <div class="category"><span>🎨</span><p>Design</p></div>
+        <div class="category"><span>📊</span><p>Business</p></div>
+        <div class="category"><span>🗣️</span><p>Languages</p></div>
+        <div class="category"><span>📚</span><p>Academics</p></div>
+        <div class="category"><span>🎵</span><p>Music</p></div>
+        <div class="category"><span>🧘</span><p>Lifestyle</p></div>
+        <div class="category"><span>🧪</span><p>Science</p></div>
+    </div>
+</section>
+
+<section class="courses">
+    <h2>✨ Featured Courses</h2>
+
+    <div class="course-list">
+
+        <div class="course">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+            <div class="course-content">
+                <span class="tag">Development</span>
+                <h3>Modern Web Development</h3>
+                <p class="rating">★★★★★ 4.8</p>
+            </div>
+        </div>
+
+        <div class="course">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1">
+            <div class="course-content">
+                <span class="tag">Design</span>
+                <h3>Graphic Design Masterclass</h3>
+                <p class="rating">★★★★★ 4.5</p>
+            </div>
+        </div>
+
+        <div class="course">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4">
+            <div class="course-content">
+                <span class="tag">Business</span>
+                <h3>Business Analytics</h3>
+                <p class="rating">★★★★★ 4.7</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h3>Learnify ✨</h3>
+    <p>Learn something new every day. Made with ♡</p>
+    <p>© 2026 Learnify. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
