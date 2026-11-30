@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator App</title>
+
+    <style>
+        * {
+            text-align: center;
+            margin: auto;
+        }
+
+        h1 {
+            color: teal;
+            margin: 50px auto;
+
+        }
+
+        .calculator {
+            /* border: 1px solid red; */
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+            width: 450px;
+            height: 500px;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        .input {
+            /* border: 1px solid red; */
+            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+            width: 420px;
+            height: 80px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        .keyboard {
+            /* border: 1px solid red; */
+            width: 420px;
+            height: 400px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        .keyboard>div {
+            /* border: 1px solid green; */
+            padding: 22px 35px;
+            font-size: 30px;
+            font-weight: 900;
+            border-radius: 15px;
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+        }
+
+        .blk {
+            background-color: black;
+            color: white;
+        }
+
+        .rd {
+            background-color: red;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>KRMU Calculator</h1>
+
+    <div class="calculator">
+        <div class="input"></div>
+        <div class="keyboard">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div class="blk">+</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div class="blk">-</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+            <div class="blk">*</div>
+            <div class="rd">C</div>
+            <div>0</div>
+            <div class="blk">=</div>
+            <div class="blk">/</div>
+        </div>
+    </div>
+</body>
+
+</html>

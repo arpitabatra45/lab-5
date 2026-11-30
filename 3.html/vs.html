@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Menu</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #faf7f4;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        .item {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px #e9e2dc;
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        h3 {
+            color: #292929;
+            margin: 0;
+            font-size: 20px;
+        }
+
+        .price {
+            color: #b58b3c;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        p {
+            color: #777;
+            line-height: 1.6;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 800px) {
+            .menu {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+            .menu {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="menu">
+
+        <div class="item">
+            <div class="top">
+                <h3>Cappuccino</h3>
+                <span class="price">$49</span>
+            </div>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="item">
+            <div class="top">
+                <h3>Americano</h3>
+                <span class="price">$49</span>
+            </div>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="item">
+            <div class="top">
+                <h3>Espresso</h3>
+                <span class="price">$49</span>
+            </div>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="item">
+            <div class="top">
+                <h3>Macchiato</h3>
+                <span class="price">$49</span>
+            </div>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="item">
+            <div class="top">
+                <h3>Mocha</h3>
+                <span class="price">$49</span>
+            </div>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="item">
+            <div class="top">
+                <h3>Coffee Latte</h3>
+                <span class="price">$49</span>
+            </div>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="item">
+            <div class="top">
+                <h3>Piccolo Latte</h3>
+                <span class="price">$49</span>
+            </div>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="item">
+            <div class="top">
+                <h3>Ristretto</h3>
+                <span class="price">$49</span>
+            </div>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="item">
+            <div class="top">
+                <h3>Affogato</h3>
+                <span class="price">$49</span>
+            </div>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
