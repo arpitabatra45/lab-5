@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>FASHIONISTA - Summer Sale</title>
+<style>
+*{margin:0;font-family:'Segoe UI',Arial}
+body{background:#fff5f7}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 25px;background:white;position:sticky;top:0;box-shadow:0 2px 10px #ffe4e6;z-index:10}
+header b{letter-spacing:2px;font-size:17px}
+header input{padding:7px 12px;border:1px solid #eee;border-radius:20px;width:220px;background:#f9fafb}
+header button{background:#111;color:white;border:none;padding:7px 15px;border-radius:20px;font-size:12px;cursor:pointer}
+.hero{background:url('https://images.unsplash.com/photo-1445205170230-053b83016050?w=1200') center/cover;height:280px;color:white;display:flex;flex-direction:column;justify-content:center;padding:0 30px;position:relative}
+.hero::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,0.35)}
+.hero *{position:relative;z-index:1}
+.hero h1{font-size:30px;line-height:1.2}
+.hero p{font-size:12px;opacity:0.9;margin:10px 0 14px;line-height:1.5;max-width:320px}
+.hero button{background:white;color:#111;border:none;padding:9px 18px;border-radius:20px;font-weight:bold;cursor:pointer;width:110px}
+.sale{background:#ff2e63;color:white;text-align:center;padding:8px;font-size:12px;font-weight:bold}
+.main{display:flex;gap:15px;padding:15px 20px;max-width:800px;margin:auto}
+.filters{width:110px;text-align:left;font-size:11px;line-height:1.8}
+.filters b{font-size:12px}
+.filters p{color:#666}
+.cats{display:flex;gap:10px}
+.cat{background:white;padding:10px;border-radius:12px;width:95px;text-align:center;box-shadow:0 3px 10px #ffe4e6;cursor:pointer}
+.cat:hover{transform:translateY(-4px)}
+.cat img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.cat b{font-size:11px;display:block;margin-top:5px}
+.prods{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.prod{background:white;border-radius:12px;width:105px;overflow:hidden;box-shadow:0 3px 10px #ffe4e6;cursor:pointer}
+.prod img{width:100%;height:95px;object-fit:cover}
+.prod div{padding:7px;text-align:left}
+.prod b{font-size:11px}
+.prod p{font-size:10px;color:#888}
+.prod .price{color:#ff2e63;font-weight:bold}
+.reviews{display:flex;gap:10px;justify-content:center;padding:15px 20px;flex-wrap:wrap}
+.rev{background:white;padding:14px;border-radius:12px;width:180px;text-align:center;box-shadow:0 3px 10px #ffe4e6}
+.rev img{width:35px;height:35px;border-radius:50%;object-fit:cover}
+.rev p{font-size:11px;color:#666;line-height:1.5;margin:8px 0}
+.rev b{font-size:11px}
+.news{background:#111;color:white;padding:20px;border-radius:14px;margin:15px 20px;text-align:center}
+.news input{padding:8px 12px;border:none;border-radius:20px;width:180px;margin-top:10px}
+.news button{background:#ff2e63;color:white;border:none;padding:8px 14px;border-radius:20px;font-weight:bold;margin-left:5px}
+footer{background:#000;color:#aaa;padding:20px;font-size:11px;display:flex;justify-content:space-between;line-height:1.9}
+footer b{color:white}
+</style>
+</head>
+<body>
+
+<header>
+<b>FASHIONISTA</b>
+<input placeholder="🔍 Search for products">
+<button>Login</button>
+</header>
+
+<div class="hero">
+<h1>Summer Sale<br>Is Here! ☀️</h1>
+<p>Up to 50% OFF on selected styles. Refresh your wardrobe with our new arrivals.</p>
+<button>Shop Now →</button>
+</div>
+
+<div class="sale">🔥 Flash Sale: Extra 20% OFF Ends In - 02 : 14 : 30 &nbsp; Shop Now</div>
+
+<div class="main">
+<div class="filters">
+<b>Filters</b><br>
+<b>Category</b><p>Men<br>Women<br>Accessories</p>
+<b>Price</b><p>Under $50<br>$50 - $100<br>$100+</p>
+<b>Color</b><p>🔴 Red &nbsp; 🔵 Blue<br>🟢 Green &nbsp; ⚫ Black</p>
+</div>
+
+<div style="flex:1">
+<div class="cats">
+<div class="cat"><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=200"><b>Men</b></div>
+<div class="cat"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=200"><b>Women</b></div>
+<div class="cat"><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=200"><b>Accessories</b></div>
+</div>
+
+<div class="prods">
+<div class="prod"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400"><div><b>Classic White Tee</b><p>Men • Cotton</p><p class="price">$19.99 <span style="color:#999;text-decoration:line-through">$39.99</span></p></div></div>
+<div class="prod"><img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400"><div><b>Floral Summer Dress</b><p>Women • New</p><p class="price">$34.99</p></div></div>
+<div class="prod"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"><div><b>Leather Backpack</b><p>Accessories</p><p class="price">$49.99</p></div></div>
+<div class="prod"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"><div><b>Red Sneakers</b><p>Unisex • Hot</p><p class="price">$59.99</p></div></div>
+</div>
+</div>
+</div>
+
+<center><h3 style="margin-top:5px">💬 What Our Customers Say</h3></center>
+<div class="reviews">
+<div class="rev"><img src="https://randomuser.me/api/portraits/women/44.jpg"><p>"Amazing quality and fast delivery. I love shopping here!"</p><b>Emily R. ⭐⭐⭐⭐⭐</b></div>
+<div class="rev"><img src="https://randomuser.me/api/portraits/men/32.jpg"><p>"Great styles and perfect fit. My go-to store now."</p><b>James K. ⭐⭐⭐⭐⭐</b></div>
+<div class="rev"><img src="https://randomuser.me/api/portraits/women/68.jpg"><p>"Best collection for summer. Highly recommended!"</p><b>Sophia L. ⭐⭐⭐⭐⭐</b></div>
+</div>
+
+<div class="news">
+<b>Stay In The Loop! ✨</b><p style="font-size:12px;color:#aaa;margin-top:5px">Sign up for exclusive offers and new arrivals.</p>
+<input placeholder="Enter your email"><button>Subscribe</button>
+</div>
+
+<footer>
+<div><b>FASHIONISTA</b><br>About Us<br>Careers<br>Store Locator</div>
+<div><b>Help</b><br>FAQs<br>Shipping<br>Returns</div>
+<div><b>Policies</b><br>Privacy Policy<br>Terms of Service</div>
+<div><b>Follow Us</b><br>📸 Instagram &nbsp; 🐦 Twitter &nbsp; 📘 Facebook</div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Wanderlust - Explore The World</title>
+<style>
+*{margin:0;font-family:'Segoe UI',Arial}
+body{background:#f8fafc}
+header{display:flex;justify-content:space-between;align-items:center;padding:13px 30px;background:white;position:sticky;top:0;box-shadow:0 2px 10px #e2e8f0;z-index:10}
+header b{color:#0ea5e9;font-size:21px}
+header a{margin:0 7px;text-decoration:none;color:#555;font-size:12px}
+.hero{background:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200') center/cover;height:340px;color:white;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative}
+.hero::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,0.35)}
+.hero *{position:relative;z-index:1}
+.hero h1{font-size:32px;line-height:1.3}
+.hero p{font-size:13px;opacity:0.9;max-width:500px;margin:12px 0 18px;line-height:1.6}
+.hero button{background:#f59e0b;color:white;border:none;padding:11px 24px;border-radius:25px;font-weight:bold;font-size:14px;cursor:pointer}
+.hero button:hover{background:#d97706}
+h2{color:#0284c7;margin:28px 0 14px;text-align:center}
+.dests{display:flex;gap:13px;justify-content:center;flex-wrap:wrap;padding:0 20px}
+.dest{background:white;border-radius:16px;width:170px;overflow:hidden;box-shadow:0 4px 15px #e2e8f0;cursor:pointer;transition:0.2s}
+.dest:hover{transform:translateY(-6px)}
+.dest img{width:100%;height:115px;object-fit:cover}
+.dest div{padding:10px;text-align:left}
+.dest b{font-size:13px}
+.dest small{color:#64748b;font-size:11px;line-height:1.4;display:block;margin-top:3px}
+.pkg{display:flex;gap:13px;justify-content:center;flex-wrap:wrap;padding:0 20px}
+.card{background:white;border-radius:16px;width:190px;overflow:hidden;box-shadow:0 4px 15px #e2e8f0;text-align:left}
+.card img{width:100%;height:110px;object-fit:cover}
+.card div{padding:11px}
+.card h4{font-size:13px}
+.card p{font-size:11px;color:#64748b;line-height:1.5;margin:6px 0}
+.card .price{color:#f59e0b;font-weight:bold;font-size:14px}
+.card button{background:#0ea5e9;color:white;border:none;padding:7px 14px;border-radius:20px;font-size:11px;font-weight:bold;cursor:pointer;margin-top:8px;width:100%}
+.tag{position:absolute;background:#f59e0b;color:white;padding:3px 8px;border-radius:10px;font-size:10px;font-weight:bold;margin:8px}
+.why{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;padding:0 20px 30px}
+.whybox{background:white;padding:16px;border-radius:14px;width:200px;box-shadow:0 3px 12px #e2e8f0;text-align:center}
+.whybox span{font-size:26px}
+.whybox b{font-size:13px;display:block;margin:8px 0 5px}
+.whybox p{font-size:11px;color:#64748b;line-height:1.5}
+</style>
+</head>
+<body>
+
+<header>
+<b>✈️ Wanderlust</b>
+<div><a href="#">Destinations</a><a href="#">Packages</a><a href="#">How It Works</a><a href="#">Testimonials</a><a href="#">Blog</a><a href="#">Contact</a></div>
+</header>
+
+<div class="hero">
+<h1>Explore the World with<br>Wanderlust</h1>
+<p>Your adventure starts here. Discover breathtaking destinations, curated tours, and unforgettable experiences.</p>
+<button>Start Your Journey →</button>
+<p style="font-size:11px;margin-top:12px">⭐ 4.9 Rated &nbsp; • &nbsp; 🌍 100+ Destinations &nbsp; • &nbsp; 👥 50k+ Happy Travellers</p>
+</div>
+
+<h2>🌍 Popular Destinations</h2>
+<div class="dests">
+<div class="dest"><img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600"><div><b>Maldives</b><small>Turquoise waters and white sandy beaches.</small></div></div>
+<div class="dest"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600"><div><b>Paris</b><small>The city of lights and romance awaits you.</small></div></div>
+<div class="dest"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600"><div><b>Bali</b><small>Experience the magic of tropical paradise.</small></div></div>
+<div class="dest"><img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600"><div><b>New York</b><small>The city that never sleeps, full of wonders.</small></div></div>
+</div>
+
+<h2>✨ Tour Packages</h2>
+<div class="pkg">
+<div class="card"><img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600"><div><h4>Maldives Escape</h4><p>Luxury resort, snorkeling, island hopping.</p><p class="price">$1,499</p><button>Book Now</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600"><div><h4>Paris Tour</h4><p>Eiffel Tower, Louvre, Seine cruise.</p><p class="price">$1,299</p><button>Book Now</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600"><div><h4>Bali Adventure</h4><p>Temples, rice terraces, beaches.</p><p class="price">$999</p><button>Book Now</button></div></div>
+</div>
+
+<h2>💙 Why Choose Wanderlust?</h2>
+<div class="why">
+<div class="whybox"><span>🛡️</span><b>Best Price Guarantee</b><p>We promise the best deals, no hidden charges.</p></div>
+<div class="whybox"><span>🧑‍✈️</span><b>Expert Guides</b><p>Local experts who know every hidden gem.</p></div>
+<div class="whybox"><span>📞</span><b>24/7 Support</b><p>We are here for you, anytime, anywhere.</p></div>
+<div class="whybox"><span>✈️</span><b>Easy Booking</b><p>Book in 2 minutes, travel stress-free.</p></div>
+</div>
+
+</body>
+</html>
